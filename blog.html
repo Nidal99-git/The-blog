@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blogg</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <p><a class="back" href="index.html">← Tillbaka</a></p>
+    <header>
+      <h2 id="blog-title">Blogg</h2>
+      <p id="blog-meta" class="meta"></p>
+    </header>
+
+    <section id="posts-section">
+      <h3>Inlägg</h3>
+      <div id="posts" class="grid"></div>
+      <div id="empty" class="empty" style="display:none;">Inga inlägg ännu.</div>
+    </section>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/blog.js"></script>
+</body>
+</html>
