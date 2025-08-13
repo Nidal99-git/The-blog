@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", () => {
   wrap.innerHTML = "";
 
   blogs
-    .slice() // نسخة حتى لا نغيّر الأصل
+    .slice()
     .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt))
     .forEach(b => {
       const a = document.createElement("a");

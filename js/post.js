@@ -13,7 +13,6 @@ document.addEventListener("DOMContentLoaded", () => {
     return;
   }
 
-  // حدّد رابط الرجوع إلى صفحة المدونة
   const parentBlog = blogs.find(b => b.id === post.blogId);
   if (parentBlog) backEl.href = `blog.html?id=${encodeURIComponent(parentBlog.id)}`;
 

@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
   metaEl.textContent = `Författare: ${blog.author} • Skapad: ${formatDate(blog.createdAt)}`;
 
   function render() {
-    // أعد قراءة posts من التخزين حتى تكون الحالة محدثة
+    
     try { posts = JSON.parse(localStorage.getItem("posts")) || posts; } catch {}
     postsWrap.innerHTML = "";
 
@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // حذف مقال من المدونة
+
   document.addEventListener("click", (e) => {
     const btn = e.target.closest("[data-del]");
     if (!btn) return;
@@ -55,9 +55,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!Number.isFinite(postId)) return;
 
     if (confirm("Är du säker att du vill ta bort inlägget?")) {
-      posts = posts.filter(p => p.id !== postId); // Array.prototype.filter
-      savePosts(); // حفظ التغيير
-      render();    // إعادة الرسم
+      posts = posts.filter(p => p.id !== postId);
+      savePosts();
+      render();
     }
   });
 
